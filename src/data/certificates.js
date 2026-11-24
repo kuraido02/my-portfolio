@@ -22,4 +22,20 @@ export const certificates = [
     file: 'third-certificate.png',
     link: '',
   },
+
+  {
+    title: 'Networking Monitoring and Troubleshooting Ensuring Reliable IT Operations',
+    issuer: 'Ethel Programming Computer Programming Services',
+    date: 'November 23, 2026',
+    file: 'fourth-certificate.png',
+    link: '',
+  },
+
+  {
+    title: 'Administrative Operations Through Artificial Intelligence',
+    issuer: 'Ethel Programming Computer Programming Services',
+    date: 'November 23, 2026',
+    file: 'fifth-certificate.png',
+    link: '',
+  },
 ]
