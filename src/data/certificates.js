@@ -38,4 +38,12 @@ export const certificates = [
     file: 'fifth-certificate.png',
     link: '',
   },
+
+  {
+    title: 'Administrative Operations Through Artificial Intelligence',
+    issuer: 'Ethel Programming Computer Programming Services',
+    date: 'November 23, 2026',
+    file: 'fifth-certificate.png',
+    link: '',
+  },
 ]
